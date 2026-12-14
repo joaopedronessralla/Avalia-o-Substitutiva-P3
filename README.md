@@ -26,7 +26,7 @@ int main(void) {
     int opcao;
     do {
          exibirMenu();
-        if (scanf("%d", &amp;opcao) != 1) {
+        if (scanf("%d", &amp; opcao) != 1) {
             printf("\nEntrada invalida. Digite um numero.\n");
             while (getchar() != '\n') { }
             opcao = -1;
