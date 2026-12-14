@@ -26,7 +26,7 @@ int main(void) {
     int opcao;
     do {
          exibirMenu();
-        if (scanf("%d", &amp; opcao) != 1) {
+        if (scanf("%d", &opcao) != 1) {
             printf("\nEntrada invalida. Digite um numero.\n");
             while (getchar() != '\n') { }
             opcao = -1;
@@ -166,7 +166,7 @@ void cadastrarMaterial(void) {
      scanf(" %29[^\n]", novo.categoria);
 
      printf("Quantidade inicial: ");
-     if (scanf("%d", &amp;novo.quantidade) != 1 || novo.quantidade &lt; 0) {
+     if (scanf("%d", &amp;novo.quantidade) != 1||novo.quantidade &lt; 0) {
          printf("Quantidade invalida.\n");
          while (getchar() != '\n') { }
          return;
@@ -180,6 +180,7 @@ void cadastrarMaterial(void) {
 
      materiais[totalMateriais] = novo;
      totalMateriais++;
+     
      printf("\nMaterial cadastrado com sucesso.\n");
 }
 
@@ -192,7 +193,6 @@ void listarMateriais(void) {
         printf("Nenhum material cadastrado.\n");
         return;
     }
-
     for (i = 0; i &lt; totalMateriais; i++) {
          printf("\nCodigo: %d\n", materiais[i].codigo);
          printf("Nome: %s\n", materiais[i].nome);
